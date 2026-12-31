@@ -2,7 +2,7 @@ VERSION = "2.2.1"
 NETWORK_PASSPHRASE = "Pi Testnet"
 
 [DOCUMENTATION]
-ORG_NAME = "Budigis Academy"
+ORG_NAME = "Budigis'"
 ORG_URL = "https://budigisfoodprodu9718.pinet.com"
 ORG_DESCRIPTION = "Pi Testnet utility token configuration for Budigis."
 
