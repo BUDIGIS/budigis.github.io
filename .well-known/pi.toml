@@ -7,7 +7,7 @@ ORG_URL = "https://budigisfoodprodu9718.pinet.com"
 ORG_DESCRIPTION = "Pi Testnet utility token configuration for Budigis."
 
 [[CURRENCIES]]
-code = "BUDIGI"
+code = "BUDIGIS"
 issuer = "GBJJDVPQKOGTSGB543GXTNTJKF6F7ME2AE5A7SOILSX77HBXVPRIIF7M"
 status = "test"
 name = "Budigis Test Token"
