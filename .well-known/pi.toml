@@ -2,14 +2,14 @@ VERSION = "2.2.1"
 NETWORK_PASSPHRASE = "Pi Testnet"
 
 [DOCUMENTATION]
-ORG_NAME = "Budigis'"
-ORG_URL = "https://budigisfoodprodu9718.pinet.com"
+ORG_NAME = "Budigis"
+ORG_URL = "https://budigis.github.io"
 ORG_DESCRIPTION = "Pi Testnet utility token configuration for Budigis."
 
 [[CURRENCIES]]
 code = "BUDIGIS"
 issuer = "GBJJDVPQKOGTSGB543GXTNTJKF6F7ME2AE5A7SOILSX77HBXVPRIIF7M"
-status = "test"
+status = "live"
 name = "Budigis Test Token"
 desc = "Utility token on the Pi Testnet."
 display_decimals = 2
